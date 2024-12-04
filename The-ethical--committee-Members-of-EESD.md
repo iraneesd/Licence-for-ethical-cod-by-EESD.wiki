@@ -23,19 +23,9 @@ Research Experiences: Geo-material Engineering
 Faculty of Civil Engineering, Shahid Rajaee Teacher Training University, Lavizan, 1678815811, Tehran, IRAN; Cellphone: +98 912 3849312, Phone and Fax: +98 21 22970021
 ([asoltani@sru.ac.ir](mailto:asoltani@sru.ac.ir)); ([abolfazl_soltani2003@yahoo.com](mailto:abolfazl_soltani2003@yahoo.com)); ([Dr.abolfazl.soltani@gmail.com](mailto:Dr.abolfazl.soltani@gmail.com))  
 
-
-
-
-
 Dr. Asadollah Ebrahimi Kani 
 Retired Senior Assistant Professor of Islamic Azad University, Islamic Azad University, Science and Research Branch
 The main fonder of EESD
-
-
-
-
-
-
 Mohammad Yazdi
 Professor
 Faculty: Earth Sciences
@@ -49,3 +39,36 @@ Dr. Mohammad yazdei Shahid Beheshti University
 1385-84, Deputy Director of Education and Planning of the Environmental Protection Agency of the country, 2004-2003, Director General of Education and Postgraduate Studies, Shahed  Besheshti University, 1382-1379, Head of the Office of Communication with graduates of Shahid Beheshti University, Academic Rank: professor
 m-yazdi@sbu.ac.ir 
 +98 (21) 2628
+
+   
+Dr. Shaban Shtaei Joybari
+ Gorgan University of Agricultural Sciences and Natural Resources, Faculty of Forestry and Wood Technology, Department of Forestry and Forestry, Senior Researcher: Forestry from 1373 to 1375. University of Tehran: Forest Sciences (Remote Sensing), Tehran University, 1997-2003.
+Academic Rank: Professor
+
+
+
+
+
+  
+
+
+
+
+
+Dr. Barat Mojaradi 
+ University of Science and Technology
+Master of Civil Engineering from Mapping, Technical College, Tabriz University, Master of Science in Photogrammetry and Remote Sensing Engineering, Department of Mapping-University of Technology, Khajeh Nasir-Al-Din Toosi Ph.D. Civil Engineering- Mapping of College of Mapping- Khaje Nasir Al-Din Toosi University of Technology
+ Associate Degree
+
+
+
+
+
+
+
+	Alireza Valipourmarandi
+Energy, Biotech-Nano, Water and Wastewater treatment
+	Assistant professor at Water research Institute of Iran
+	+989223644917
+	[alirezavalipour.envi@gmail.com](mailto:alirezavalipour.envi@gmail.com)
+
