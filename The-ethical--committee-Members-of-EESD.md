@@ -1,0 +1,51 @@
+The ethical  committee Members of EESD
+The Scientific Association has:
+ 12  main staff 200 faculty members and master students and associate members of the association 4000 members and supporters and interested students and 6 provincial representatives in the western provinces of the country and 4 representatives in other provinces of Iran.
+Among these scientist these Recherche’s  have been elected as the members of ethical committee members.
+
+
+Dr. Jalal Valiallahi  Shahid Rajaee Teacher Training University
+ The founder of the board and the chairman of the board of director
+Email: [Jvaliallahi@sru.ac.ir](mailto:Jvaliallahi@sru.ac.ir)           [iraneesd@yahoo.com](mailto:iraneesd@yahoo.com)
+presidentE of EESD
+Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. http://www.sru.ac.ir/environment/
+
+ 	Naser Ebadati 
+	Associate professor , 
+	Islamshaher Islamic Azad University 
+	EESD vice president, 
+[drebadati@yahoo.com](mailto:drebadati@yahoo.com) 
+
+Dr. Abolfazl Soltani 
+EESD treasurer
+Associate Professor in Geosciences
+Research Experiences: Geo-material Engineering
+Faculty of Civil Engineering, Shahid Rajaee Teacher Training University, Lavizan, 1678815811, Tehran, IRAN; Cellphone: +98 912 3849312, Phone and Fax: +98 21 22970021
+([asoltani@sru.ac.ir](mailto:asoltani@sru.ac.ir)); ([abolfazl_soltani2003@yahoo.com](mailto:abolfazl_soltani2003@yahoo.com)); ([Dr.abolfazl.soltani@gmail.com](mailto:Dr.abolfazl.soltani@gmail.com))  
+
+
+
+
+
+Dr. Asadollah Ebrahimi Kani 
+Retired Senior Assistant Professor of Islamic Azad University, Islamic Azad University, Science and Research Branch
+The main fonder of EESD
+
+
+
+
+
+
+Mohammad Yazdi
+Professor
+Faculty: Earth Sciences
+Department: Inorganic Geology and Water
+Phone: +98 (21) 2628 
+Email: [m-yazdi@sbu.ac.ir](mailto:m-yazdi@sbu.ac.ir)
+Personal website: 
+  
+Dr. Mohammad yazdei Shahid Beheshti University
+ Geology with geochemical orientation, 2010- 2010, Deputy of Education and Research of Environmental Protection Agency, 1389-1385, Member of the Education Committee of the Supreme Council of the Cultural Revolution, 
+1385-84, Deputy Director of Education and Planning of the Environmental Protection Agency of the country, 2004-2003, Director General of Education and Postgraduate Studies, Shahed  Besheshti University, 1382-1379, Head of the Office of Communication with graduates of Shahid Beheshti University, Academic Rank: professor
+m-yazdi@sbu.ac.ir 
++98 (21) 2628
