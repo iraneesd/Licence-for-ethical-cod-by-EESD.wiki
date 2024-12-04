@@ -62,13 +62,15 @@ Master of Civil Engineering from Mapping, Technical College, Tabriz University, 
 
 
 
-
-
-
-
-	Alireza Valipourmarandi
+Alireza Valipourmarandi
 Energy, Biotech-Nano, Water and Wastewater treatment
 	Assistant professor at Water research Institute of Iran
 	+989223644917
 	[alirezavalipour.envi@gmail.com](mailto:alirezavalipour.envi@gmail.com)
+Mansoor Shahvali,(retired) Professor
+دانشکده کشاورزی
+[Research Profile Page daneshara-alias](https://profile.shirazu.ac.ir/en/~shahvali)
+Email
 
+Resume
+[Download](https://agri.shirazu.ac.ir/en/members?p_p_auth=K32iulFd&p_p_id=eduteacherdisplay_WAR_edumanagerportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_eduteacherdisplay_WAR_edumanagerportlet_teacherId=1386591&_eduteacherdisplay_WAR_edumanagerportlet_cmd=TeacherResumeFile&_eduteacherdisplay_WAR_edumanagerportlet_teacherArticleId=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageAddress=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageScreenName=shahvali&_eduteacherdisplay_WAR_edumanagerportlet_teacherUserId=1386584&_eduteacherdisplay_WAR_edumanagerportlet_pureSection=thesis&_eduteacherdisplay_WAR_edumanagerportlet_mvcPath=%2Fedu-teacher-display%2Fview_teacher.jsp)
