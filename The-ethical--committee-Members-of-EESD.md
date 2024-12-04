@@ -2,18 +2,17 @@ The ethical  committee Members of EESD
 The Scientific Association has:
  12  main staff 200 faculty members and master students and associate members of the association 4000 members and supporters and interested students and 6 provincial representatives in the western provinces of the country and 4 representatives in other provinces of Iran.
 Among these scientist these Recherche’s  have been elected as the members of ethical committee members.
-
-
 Dr. Jalal Valiallahi  Shahid Rajaee Teacher Training University
  The founder of the board and the chairman of the board of director
 Email: [Jvaliallahi@sru.ac.ir](mailto:Jvaliallahi@sru.ac.ir)           [iraneesd@yahoo.com](mailto:iraneesd@yahoo.com)
 presidentE of EESD
-Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. http://www.sru.ac.ir/environment/
+Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. 
+https://www.sru.ac.ir/valiolahi/
 
- 	Naser Ebadati 
-	Associate professor , 
-	Islamshaher Islamic Azad University 
-	EESD vice president, 
+ Naser Ebadati 
+Associate professor , 
+Islamshaher Islamic Azad University 
+EESD vice president, 
 [drebadati@yahoo.com](mailto:drebadati@yahoo.com) 
 
 Dr. Abolfazl Soltani 
@@ -26,7 +25,8 @@ Faculty of Civil Engineering, Shahid Rajaee Teacher Training University, Lavizan
 Dr. Asadollah Ebrahimi Kani 
 Retired Senior Assistant Professor of Islamic Azad University, Islamic Azad University, Science and Research Branch
 The main fonder of EESD
-Mohammad Yazdi
+
+Dr. Mohammad Yazdi
 Professor
 Faculty: Earth Sciences
 Department: Inorganic Geology and Water
@@ -45,22 +45,10 @@ Dr. Shaban Shtaei Joybari
  Gorgan University of Agricultural Sciences and Natural Resources, Faculty of Forestry and Wood Technology, Department of Forestry and Forestry, Senior Researcher: Forestry from 1373 to 1375. University of Tehran: Forest Sciences (Remote Sensing), Tehran University, 1997-2003.
 Academic Rank: Professor
 
-
-
-
-
-  
-
-
-
-
-
 Dr. Barat Mojaradi 
  University of Science and Technology
 Master of Civil Engineering from Mapping, Technical College, Tabriz University, Master of Science in Photogrammetry and Remote Sensing Engineering, Department of Mapping-University of Technology, Khajeh Nasir-Al-Din Toosi Ph.D. Civil Engineering- Mapping of College of Mapping- Khaje Nasir Al-Din Toosi University of Technology
  Associate Degree
-
-
 
 Alireza Valipourmarandi
 Energy, Biotech-Nano, Water and Wastewater treatment
