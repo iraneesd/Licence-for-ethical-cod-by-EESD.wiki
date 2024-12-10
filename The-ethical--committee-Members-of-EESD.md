@@ -9,9 +9,10 @@ Email: [Jvaliallahi@sru.ac.ir](mailto:Jvaliallahi@sru.ac.ir)           [iraneesd
 presidentE of EESD
 Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. 
 https://www.sru.ac.ir/valiolahi/
-![my photo ok](https://github.com/user-attachments/assets/44894b6f-d361-496a-925e-53bc47b842bb)
+!![Dr. Jalal Valiallahi]([my photo ok](https://github.com/user-attachments/assets/d8f49b2a-22c3-489e-b51c-46dc7772b92a))
 
- Naser Ebadati 
+
+Dr. Naser Ebadati 
 Associate professor , 
 Islamshaher Islamic Azad University 
 EESD vice president, 
