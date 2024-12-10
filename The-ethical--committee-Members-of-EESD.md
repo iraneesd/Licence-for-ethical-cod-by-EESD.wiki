@@ -2,12 +2,14 @@ The ethical  committee Members of EESD
 The Scientific Association has:
  12  main staff 200 faculty members and master students and associate members of the association 4000 members and supporters and interested students and 6 provincial representatives in the western provinces of the country and 4 representatives in other provinces of Iran.
 Among these scientist these Recherche’s  have been elected as the members of ethical committee members.
+
 Dr. Jalal Valiallahi  Shahid Rajaee Teacher Training University
  The founder of the board and the chairman of the board of director
 Email: [Jvaliallahi@sru.ac.ir](mailto:Jvaliallahi@sru.ac.ir)           [iraneesd@yahoo.com](mailto:iraneesd@yahoo.com)
 presidentE of EESD
 Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. 
 https://www.sru.ac.ir/valiolahi/
+![my photo ok](https://github.com/user-attachments/assets/44894b6f-d361-496a-925e-53bc47b842bb)
 
  Naser Ebadati 
 Associate professor , 
