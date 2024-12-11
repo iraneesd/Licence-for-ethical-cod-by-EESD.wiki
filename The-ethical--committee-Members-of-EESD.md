@@ -9,14 +9,20 @@ Email: [Jvaliallahi@sru.ac.ir](mailto:Jvaliallahi@sru.ac.ir)           [iraneesd
 presidentE of EESD
 Associate professor in the Environmental  Science Department of Shahid Rajaee Teacher Training University. 
 https://www.sru.ac.ir/valiolahi/
-!![Dr. Jalal Valiallahi]([my photo ok](https://github.com/user-attachments/assets/d8f49b2a-22c3-489e-b51c-46dc7772b92a))
-
+![image](https://github.com/user-attachments/assets/0aaca113-7f37-42cb-9070-47f7df362c92)
 
 Dr. Naser Ebadati 
 Associate professor , 
 Islamshaher Islamic Azad University 
 EESD vice president, 
 [drebadati@yahoo.com](mailto:drebadati@yahoo.com) 
+![image](https://github.com/user-attachments/assets/a24d5561-2df2-4fce-b035-72ed9b8e2c27)
+
+Dr. Hossein Yousefi
+Associate Professor, Renewable Energies and Environment, Faculty of New Sciences and Technologies
+Verified email at ut.ac.ir - [Homepage](https://rtis2.ut.ac.ir/cv/hosseinyousefi)
+[Energy and Environment](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:energy_and_environment)[Renewable Energies](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:renewable_energies)[Water and Energy](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:water_and_energy)[Carbon Footprint](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:carbon_footprint)
+![Dr  yosefi](https://github.com/user-attachments/assets/bce814ba-95d7-4caa-8920-392bfacc71b7)
 
 Dr. Abolfazl Soltani 
 EESD treasurer
@@ -24,6 +30,7 @@ Associate Professor in Geosciences
 Research Experiences: Geo-material Engineering
 Faculty of Civil Engineering, Shahid Rajaee Teacher Training University, Lavizan, 1678815811, Tehran, IRAN; Cellphone: +98 912 3849312, Phone and Fax: +98 21 22970021
 ([asoltani@sru.ac.ir](mailto:asoltani@sru.ac.ir)); ([abolfazl_soltani2003@yahoo.com](mailto:abolfazl_soltani2003@yahoo.com)); ([Dr.abolfazl.soltani@gmail.com](mailto:Dr.abolfazl.soltani@gmail.com))  
+![image](https://github.com/user-attachments/assets/e5f0d0a3-c19a-4f4d-8632-cd998a545bce)
 
 Dr. Asadollah Ebrahimi Kani 
 Retired Senior Assistant Professor of Islamic Azad University, Islamic Azad University, Science and Research Branch
@@ -47,6 +54,7 @@ m-yazdi@sbu.ac.ir
 Dr. Shaban Shtaei Joybari
  Gorgan University of Agricultural Sciences and Natural Resources, Faculty of Forestry and Wood Technology, Department of Forestry and Forestry, Senior Researcher: Forestry from 1373 to 1375. University of Tehran: Forest Sciences (Remote Sensing), Tehran University, 1997-2003.
 Academic Rank: Professor
+![image](https://github.com/user-attachments/assets/df845b03-b5d6-4149-87c9-bd83ddd0c452)
 
 Dr. Barat Mojaradi 
  University of Science and Technology
@@ -58,10 +66,10 @@ Energy, Biotech-Nano, Water and Wastewater treatment
 	Assistant professor at Water research Institute of Iran
 	+989223644917
 	[alirezavalipour.envi@gmail.com](mailto:alirezavalipour.envi@gmail.com)
-Mansoor Shahvali,(retired) Professor
+
+Dr. Mansoor Shahvali,(retired) Professor
 دانشکده کشاورزی
 [Research Profile Page daneshara-alias](https://profile.shirazu.ac.ir/en/~shahvali)
 Email
-
 Resume
 [Download](https://agri.shirazu.ac.ir/en/members?p_p_auth=K32iulFd&p_p_id=eduteacherdisplay_WAR_edumanagerportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_eduteacherdisplay_WAR_edumanagerportlet_teacherId=1386591&_eduteacherdisplay_WAR_edumanagerportlet_cmd=TeacherResumeFile&_eduteacherdisplay_WAR_edumanagerportlet_teacherArticleId=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageAddress=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageScreenName=shahvali&_eduteacherdisplay_WAR_edumanagerportlet_teacherUserId=1386584&_eduteacherdisplay_WAR_edumanagerportlet_pureSection=thesis&_eduteacherdisplay_WAR_edumanagerportlet_mvcPath=%2Fedu-teacher-display%2Fview_teacher.jsp)
