@@ -1,6 +1,7 @@
 The ethical  committee Members of EESD
 The Scientific Association has:
  12  main staff 200 faculty members and master students and associate members of the association 4000 members and supporters and interested students and 6 provincial representatives in the western provinces of the country and 4 representatives in other provinces of Iran.
+
 Among these scientist these Recherche’s  have been elected as the members of ethical committee members.
 
 Dr. Jalal Valiallahi  Shahid Rajaee Teacher Training University
@@ -20,6 +21,13 @@ EESD vice president,
 [drebadati@yahoo.com](mailto:drebadati@yahoo.com) 
 
 ![image](https://github.com/user-attachments/assets/a24d5561-2df2-4fce-b035-72ed9b8e2c27)
+Dr. Mansoor Shahvali,(retired) Professor
+[Research Profile Page daneshara-alias](https://profile.shirazu.ac.ir/en/~shahvali)
+Email
+Resume
+[Download](https://agri.shirazu.ac.ir/en/members?p_p_auth=K32iulFd&p_p_id=eduteacherdisplay_WAR_edumanagerportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_eduteacherdisplay_WAR_edumanagerportlet_teacherId=1386591&_eduteacherdisplay_WAR_edumanagerportlet_cmd=TeacherResumeFile&_eduteacherdisplay_WAR_edumanagerportlet_teacherArticleId=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageAddress=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageScreenName=shahvali&_eduteacherdisplay_WAR_edumanagerportlet_teacherUserId=1386584&_eduteacherdisplay_WAR_edumanagerportlet_pureSection=thesis&_eduteacherdisplay_WAR_edumanagerportlet_mvcPath=%2Fedu-teacher-display%2Fview_teacher.jsp)
+
+![image](https://github.com/user-attachments/assets/1b46918f-f9a9-47bb-8082-6290731a0045)
 
 Dr. Hossein Yousefi
 Associate Professor, Renewable Energies and Environment, Faculty of New Sciences and Technologies
@@ -27,7 +35,6 @@ Verified email at ut.ac.ir - [Homepage](https://rtis2.ut.ac.ir/cv/hosseinyousefi
 [Energy and Environment](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:energy_and_environment)[Renewable Energies](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:renewable_energies)[Water and Energy](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:water_and_energy)[Carbon Footprint](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:carbon_footprint)
 
 ![image](https://github.com/user-attachments/assets/c104705a-77dd-420a-a96c-e25ba12b20ac)
-
 
 
 Dr. Abolfazl Soltani 
@@ -60,6 +67,7 @@ m-yazdi@sbu.ac.ir
 Dr. Shaban Shtaei Joybari
  Gorgan University of Agricultural Sciences and Natural Resources, Faculty of Forestry and Wood Technology, Department of Forestry and Forestry, Senior Researcher: Forestry from 1373 to 1375. University of Tehran: Forest Sciences (Remote Sensing), Tehran University, 1997-2003.
 Academic Rank: Professor
+
 ![image](https://github.com/user-attachments/assets/df845b03-b5d6-4149-87c9-bd83ddd0c452)
 
 Dr. Barat Mojaradi 
@@ -73,9 +81,3 @@ Energy, Biotech-Nano, Water and Wastewater treatment
 	+989223644917
 	[alirezavalipour.envi@gmail.com](mailto:alirezavalipour.envi@gmail.com)
 
-Dr. Mansoor Shahvali,(retired) Professor
-دانشکده کشاورزی
-[Research Profile Page daneshara-alias](https://profile.shirazu.ac.ir/en/~shahvali)
-Email
-Resume
-[Download](https://agri.shirazu.ac.ir/en/members?p_p_auth=K32iulFd&p_p_id=eduteacherdisplay_WAR_edumanagerportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_eduteacherdisplay_WAR_edumanagerportlet_teacherId=1386591&_eduteacherdisplay_WAR_edumanagerportlet_cmd=TeacherResumeFile&_eduteacherdisplay_WAR_edumanagerportlet_teacherArticleId=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageAddress=&_eduteacherdisplay_WAR_edumanagerportlet_PersonalPageScreenName=shahvali&_eduteacherdisplay_WAR_edumanagerportlet_teacherUserId=1386584&_eduteacherdisplay_WAR_edumanagerportlet_pureSection=thesis&_eduteacherdisplay_WAR_edumanagerportlet_mvcPath=%2Fedu-teacher-display%2Fview_teacher.jsp)
