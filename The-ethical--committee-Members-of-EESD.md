@@ -25,6 +25,7 @@ Dr. Hossein Yousefi
 Associate Professor, Renewable Energies and Environment, Faculty of New Sciences and Technologies
 Verified email at ut.ac.ir - [Homepage](https://rtis2.ut.ac.ir/cv/hosseinyousefi)
 [Energy and Environment](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:energy_and_environment)[Renewable Energies](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:renewable_energies)[Water and Energy](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:water_and_energy)[Carbon Footprint](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:carbon_footprint)
+
 ![image](https://github.com/user-attachments/assets/c104705a-77dd-420a-a96c-e25ba12b20ac)
 
 
