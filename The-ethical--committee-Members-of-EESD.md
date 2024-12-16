@@ -40,7 +40,8 @@ Verified email at ut.ac.ir - [Homepage](https://rtis2.ut.ac.ir/cv/hosseinyousefi
 Soil Conservation and Watershed Management Research Institute
 Dr. Masoud Ghodrzi is an associate professor specializing in drought and climate change at the Soil and Water Conservation Research Institute in Iran. He has a background in rangeland and watershed engineering from the University of Agricultural Sciences and Natural Resources in Gorgan. Dr. Ghodrzi has authored numerous research papers, contributing significantly to his field.
 
-![Godarzi small](https://github.com/user-attachments/assets/90bf8b5a-cc8f-4cb0-a40e-609d7a9e0701)
+![Godarzi small](https://github.com/user-attachments/assets/d5ff4140-b168-4113-848a-11098f4d7bba)
+
 
 Dr. Abolfazl Soltani 
 EESD treasurer
